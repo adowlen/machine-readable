@@ -112,6 +112,56 @@
 
     main { padding: 2.4rem 0 3.5rem; }
 
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.1rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tab {
+      appearance: none;
+      border: 0;
+      border-bottom: 3px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 1.05rem;
+      font-weight: 750;
+      padding: 0.6rem 0.9rem;
+      margin-bottom: -1px;
+      cursor: pointer;
+    }
+
+    .tab[aria-selected="true"] {
+      color: var(--text);
+      border-bottom-color: var(--amber);
+    }
+
+    .tab-count {
+      display: inline-block;
+      min-width: 1.7em;
+      margin-left: 0.35rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0.05rem 0.45rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .tab[aria-selected="true"] .tab-count { color: var(--amber-soft); }
+
+    .panel-note {
+      margin: 0 0 1.2rem;
+      color: var(--muted);
+    }
+
+    .tabpanel[hidden] { display: none; }
+
     .section-head {
       display: flex;
       align-items: end;
@@ -252,14 +302,17 @@
   </header>
 
   <main class="wrap">
-    <div class="section-head">
-      <h2>Meta-analyses</h2>
-      <p>Briefs that combine two or more earlier Machine Readable analyses and read them together. Each card names the briefs it builds on.</p>
+    <div class="tabs" role="tablist" aria-label="Brief collections">
+      <button class="tab" role="tab" id="tab-meta" aria-controls="panel-meta" aria-selected="true" data-hash="#meta-analyses">Meta-analyses <span class="tab-count"></span></button>
+      <button class="tab" role="tab" id="tab-individual" aria-controls="panel-individual" aria-selected="false" data-hash="#individual-analyses">Individual Analyses <span class="tab-count"></span></button>
     </div>
 
-    <section class="grid" aria-label="Meta-analyses: syntheses of earlier Machine Readable briefs">
+    <div class="tabpanel" role="tabpanel" id="panel-meta" aria-labelledby="tab-meta">
+      <p class="panel-note">Briefs that combine two or more earlier Machine Readable analyses and read them together. Each card names the briefs it builds on.</p>
+      <section class="grid" aria-label="Meta-analyses: syntheses of earlier Machine Readable briefs">
+<!-- Meta-analyses: briefs that synthesize two or more earlier briefs. Each card carries a Builds on line. -->
 
-<article class="card featured">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/us-data-center-water-comparison/main/charts_web/hero.png" alt="Hero graphic for the data center water comparison brief">
               <div class="card-body">
                 <p class="date">October 13, 2026</p>
@@ -314,14 +367,12 @@
               </div>
             </article>
     </section>
-
-    <div class="section-head">
-      <h2>Published briefs</h2>
-      <p>Every brief links to its full public repository.</p>
     </div>
 
-    <section class="grid" aria-label="Published Machine Readable briefs">
-<!-- New briefs are added at the top of this grid, newest first. Briefs that synthesize earlier briefs go in the Meta-analyses section above. -->
+    <div class="tabpanel" role="tabpanel" id="panel-individual" aria-labelledby="tab-individual">
+      <p class="panel-note">Every brief links to its full public repository.</p>
+      <section class="grid" aria-label="Individual Machine Readable briefs">
+<!-- New briefs are added at the top of this grid, newest first. Briefs that synthesize earlier briefs go in the Meta-analyses panel. -->
 
 <article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-residential-health-complaints-data-brief/main/hero.png" alt="Hero graphic for the Denver Residential Health Complaints brief">
@@ -843,6 +894,7 @@
               </div>
             </article>
     </section>
+    </div>
 
     <aside class="note">
       <strong>Bring this to your city.</strong> The data is already public where you live too. Fork a brief repository, point the same playbook at your city's open data portal, and publish what you find.
@@ -852,5 +904,27 @@
   <footer>
     <div class="wrap">Machine Readable - free, open, reproducible civic data. Reuse with attribution.</div>
   </footer>
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+      tabs.forEach(function (t) {
+        var panel = document.getElementById(t.getAttribute('aria-controls'));
+        var count = t.querySelector('.tab-count');
+        if (panel && count) count.textContent = panel.querySelectorAll('.card').length;
+        t.addEventListener('click', function () { activate(t, true); });
+      });
+      function activate(tab, updateHash) {
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+        });
+        if (updateHash) history.replaceState(null, '', tab.getAttribute('data-hash'));
+      }
+      var start = tabs[0];
+      tabs.forEach(function (t) { if (t.getAttribute('data-hash') === location.hash) start = t; });
+      activate(start, false);
+    })();
+  </script>
 </body>
 </html>
