@@ -187,6 +187,14 @@
       color: var(--muted);
     }
 
+
+    .builds-on {
+      margin: 0.85rem 0 0;
+      color: var(--teal-soft);
+      font-size: 0.92rem;
+      font-weight: 650;
+    }
+
     .repo-link {
       display: inline-flex;
       align-items: center;
@@ -245,23 +253,77 @@
 
   <main class="wrap">
     <div class="section-head">
-      <h2>Published briefs</h2>
-      <p>Every brief links to its full public repository.</p>
+      <h2>Meta-analyses</h2>
+      <p>Briefs that combine two or more earlier Machine Readable analyses and read them together. Each card names the briefs it builds on.</p>
     </div>
 
-    <section class="grid" aria-label="Published Machine Readable briefs">
+    <section class="grid" aria-label="Meta-analyses: syntheses of earlier Machine Readable briefs">
 
-      <article class="card featured">
+<article class="card featured">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/us-data-center-water-comparison/main/charts_web/hero.png" alt="Hero graphic for the data center water comparison brief">
               <div class="card-body">
                 <p class="date">October 13, 2026</p>
                 <h3>Data Center Water, Compared</h3>
                 <p class="summary">Irrigation used up about 101 trillion liters in 2015; every US data center combined used 0.86% of that. One day of farm use equals about 117 days of data centers. Most charts in this fight mix water taken out with water used up - a 31x cheat.</p>
-                <a class="repo-link" href="https://github.com/adowlen/us-data-center-water-comparison">Read the brief repository</a>
+                <p class="builds-on">Builds on Data Center Water: Known vs. Asserted (October 12, 2026), setting its figures against national water-use totals.</p>
+          <a class="repo-link" href="https://github.com/adowlen/us-data-center-water-comparison">Read the brief repository</a>
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
+              <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-state-grants-data-brief/main/hero.png" alt="Hero graphic for the Nashville State Grant Awards brief">
+              <div class="card-body">
+                <p class="date">December 11, 2026</p>
+                <h3>Nashville State Grant Awards</h3>
+                <p class="summary">One $65 million line is 17.65 percent of Nashville's entire $368.2 million state grant schedule (FY 2016-FY 2024); only 0.73 percent is recorded as passed through to subrecipients, against $2.92 billion and 1.63 percent in the federal schedule.</p>
+                <p class="builds-on">Builds on Nashville Federal Grant Awards (December 10, 2026), comparing the state schedule against the federal one.</p>
+          <a class="repo-link" href="https://github.com/adowlen/nashville-state-grants-data-brief">Read the brief repository</a>
+              </div>
+            </article>
+
+<article class="card">
+              <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-bought-at-the-peak-data-brief/main/hero.png" alt="Hero graphic for the Who Bought at the Peak brief">
+              <div class="card-body">
+                <p class="date">December 2, 2026</p>
+                <h3>Who Bought at the Peak</h3>
+                <p class="summary">A PARCL map puts 21.5 percent of Denver listings asking below the seller's purchase price. In the assessor's records, two in three 2021 and 2022 buyers paid more than their homes' typical value today on the ZIP index, against 2.2 percent of pre-2020 buyers.</p>
+                <p class="builds-on">Builds on Denver Property Sales (October 16, 2026), repricing its purchase record on a ZIP-level value index.</p>
+          <a class="repo-link" href="https://github.com/adowlen/denver-bought-at-the-peak-data-brief">Read the brief repository</a>
+              </div>
+            </article>
+
+<article class="card">
+              <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-rents-by-neighborhood-data-brief/main/hero.png" alt="Hero graphic for the Denver Rents by ZIP Code brief">
+              <div class="card-body">
+                <p class="date">December 2, 2026</p>
+                <h3>Denver Rents by ZIP Code</h3>
+                <p class="summary">Across 29 Denver ZIP codes, the ones that permitted the most new buildings per 1,000 existing homes from 2021 to 2026 recorded the smallest real rent declines: top-quartile median 10.9 percent against 18.2 percent for the lowest quartile.</p>
+                <p class="builds-on">Builds on Denver Rents and Permits (December 2, 2026), joining its rent series to permit counts by ZIP code.</p>
+          <a class="repo-link" href="https://github.com/adowlen/denver-rents-by-neighborhood-data-brief">Read the brief repository</a>
+              </div>
+            </article>
+
+<article class="card">
+              <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-rents-data-brief/main/hero.png" alt="Hero graphic for the Denver Rents and Permits brief">
+              <div class="card-body">
+                <p class="date">December 2, 2026</p>
+                <h3>Denver Rents and Permits</h3>
+                <p class="summary">Real multifamily rent fell 15.2 percent in four years on ZORI deflated by CPI-U; city permit records show new-building permits down 44.1 percent from 2021 to 2025, with the median received-to-issued time up from 48 to 135 days.</p>
+                <p class="builds-on">Builds on Denver Housing Permits (October 11, 2026) and Denver Net Housing Change (October 15, 2026), joining their permits record to the metro rent series.</p>
+          <a class="repo-link" href="https://github.com/adowlen/denver-rents-data-brief">Read the brief repository</a>
+              </div>
+            </article>
+    </section>
+
+    <div class="section-head">
+      <h2>Published briefs</h2>
+      <p>Every brief links to its full public repository.</p>
+    </div>
+
+    <section class="grid" aria-label="Published Machine Readable briefs">
+<!-- New briefs are added at the top of this grid, newest first. Briefs that synthesize earlier briefs go in the Meta-analyses section above. -->
+
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-residential-health-complaints-data-brief/main/hero.png" alt="Hero graphic for the Denver Residential Health Complaints brief">
               <div class="card-body">
                 <p class="date">December 21, 2026</p>
@@ -271,7 +333,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-pavement-treatments-data-brief/main/hero.png" alt="Hero graphic for the Denver Pavement Treatments and Condition brief">
               <div class="card-body">
                 <p class="date">December 20, 2026</p>
@@ -281,7 +343,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-foreclosure-filings-data-brief/main/hero.png" alt="Hero graphic for the Denver Foreclosure Filings brief">
               <div class="card-body">
                 <p class="date">December 19, 2026</p>
@@ -291,7 +353,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-general-government-salaries-data-brief/main/hero.png" alt="Hero graphic for the Nashville General Government Base Salaries brief">
               <div class="card-body">
                 <p class="date">December 18, 2026</p>
@@ -301,7 +363,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-ebid-govdeals-data-brief/main/hero.png" alt="Hero graphic for the Nashville eBid GovDeals Surplus Sales brief">
               <div class="card-body">
                 <p class="date">December 16, 2026</p>
@@ -311,7 +373,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-energy-benchmarking-data-brief/main/hero.png" alt="Hero graphic for the Nashville Metro Energy Benchmarking brief">
               <div class="card-body">
                 <p class="date">December 15, 2026</p>
@@ -321,7 +383,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-capital-projects-data-brief/main/hero.png" alt="Hero graphic for the Nashville Capital Projects brief">
               <div class="card-body">
                 <p class="date">December 14, 2026</p>
@@ -331,7 +393,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-registered-contractors-data-brief/main/hero.png" alt="Hero graphic for the Nashville Registered Contractors brief">
               <div class="card-body">
                 <p class="date">December 13, 2026</p>
@@ -341,17 +403,7 @@
               </div>
             </article>
 
-      <article class="card">
-              <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-state-grants-data-brief/main/hero.png" alt="Hero graphic for the Nashville State Grant Awards brief">
-              <div class="card-body">
-                <p class="date">December 11, 2026</p>
-                <h3>Nashville State Grant Awards</h3>
-                <p class="summary">One $65 million line is 17.65 percent of Nashville's entire $368.2 million state grant schedule (FY 2016-FY 2024); only 0.73 percent is recorded as passed through to subrecipients, against $2.92 billion and 1.63 percent in the federal schedule.</p>
-                <a class="repo-link" href="https://github.com/adowlen/nashville-state-grants-data-brief">Read the brief repository</a>
-              </div>
-            </article>
-
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-federal-grants-data-brief/main/hero.png" alt="Hero graphic for the Nashville Federal Grant Awards brief">
               <div class="card-body">
                 <p class="date">December 10, 2026</p>
@@ -361,7 +413,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-vendor-payments-data-brief/main/hero.png" alt="Hero graphic for the Nashville Metro Vendor Payments brief">
               <div class="card-body">
                 <p class="date">December 9, 2026</p>
@@ -371,7 +423,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-tree-plantings-data-brief/main/hero.png" alt="Hero graphic for the Nashville Tree Plantings brief">
               <div class="card-body">
                 <p class="date">December 7, 2026</p>
@@ -381,7 +433,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-employee-earnings-data-brief/main/hero.png" alt="Hero graphic for the Nashville Metro Government Employee Earnings brief">
               <div class="card-body">
                 <p class="date">December 4, 2026</p>
@@ -391,37 +443,7 @@
               </div>
             </article>
 
-      <article class="card">
-              <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-bought-at-the-peak-data-brief/main/hero.png" alt="Hero graphic for the Who Bought at the Peak brief">
-              <div class="card-body">
-                <p class="date">December 2, 2026</p>
-                <h3>Who Bought at the Peak</h3>
-                <p class="summary">A PARCL map puts 21.5 percent of Denver listings asking below the seller's purchase price. In the assessor's records, two in three 2021 and 2022 buyers paid more than their homes' typical value today on the ZIP index, against 2.2 percent of pre-2020 buyers.</p>
-                <a class="repo-link" href="https://github.com/adowlen/denver-bought-at-the-peak-data-brief">Read the brief repository</a>
-              </div>
-            </article>
-
-      <article class="card">
-              <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-rents-by-neighborhood-data-brief/main/hero.png" alt="Hero graphic for the Denver Rents by ZIP Code brief">
-              <div class="card-body">
-                <p class="date">December 2, 2026</p>
-                <h3>Denver Rents by ZIP Code</h3>
-                <p class="summary">Across 29 Denver ZIP codes, the ones that permitted the most new buildings per 1,000 existing homes from 2021 to 2026 recorded the smallest real rent declines: top-quartile median 10.9 percent against 18.2 percent for the lowest quartile.</p>
-                <a class="repo-link" href="https://github.com/adowlen/denver-rents-by-neighborhood-data-brief">Read the brief repository</a>
-              </div>
-            </article>
-
-      <article class="card">
-              <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-rents-data-brief/main/hero.png" alt="Hero graphic for the Denver Rents and Permits brief">
-              <div class="card-body">
-                <p class="date">December 2, 2026</p>
-                <h3>Denver Rents and Permits</h3>
-                <p class="summary">Real multifamily rent fell 15.2 percent in four years on ZORI deflated by CPI-U; city permit records show new-building permits down 44.1 percent from 2021 to 2025, with the median received-to-issued time up from 48 to 135 days.</p>
-                <a class="repo-link" href="https://github.com/adowlen/denver-rents-data-brief">Read the brief repository</a>
-              </div>
-            </article>
-
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/davidson-election-results-data-brief/main/hero.png" alt="Hero graphic for the Davidson County Election Results brief">
               <div class="card-body">
                 <p class="date">December 2, 2026</p>
@@ -431,7 +453,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-budget-expenses-data-brief/main/hero.png" alt="Hero graphic for the Nashville Budget Expenses brief">
               <div class="card-body">
                 <p class="date">December 1, 2026</p>
@@ -441,7 +463,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-budget-revenues-data-brief/main/hero.png" alt="Hero graphic for the Nashville Budget Revenues brief">
               <div class="card-body">
                 <p class="date">November 29, 2026</p>
@@ -451,7 +473,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-parcels-data-brief/main/hero.png" alt="Hero graphic for the Nashville Parcels brief">
               <div class="card-body">
                 <p class="date">November 28, 2026</p>
@@ -461,7 +483,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-teardown-ledger-data-brief/main/hero.png" alt="Hero graphic for the Denver Teardown Ledger brief">
               <div class="card-body">
                 <p class="date">November 21, 2026</p>
@@ -471,7 +493,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-bikeways-data-brief/main/hero.png" alt="Hero graphic for the Nashville Bikeways brief">
               <div class="card-body">
                 <p class="date">November 15, 2026</p>
@@ -481,7 +503,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-high-injury-network-data-brief/main/hero.png" alt="Hero graphic for the Nashville High Injury Network brief">
               <div class="card-body">
                 <p class="date">November 14, 2026</p>
@@ -491,7 +513,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-crosswalks-data-brief/main/hero.png" alt="Hero graphic for the Nashville crosswalks brief">
               <div class="card-body">
                 <p class="date">November 13, 2026</p>
@@ -501,7 +523,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-right-of-way-permits-data-brief/main/hero.png" alt="Hero graphic for the Nashville right-of-way permits brief">
               <div class="card-body">
                 <p class="date">November 12, 2026</p>
@@ -511,7 +533,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-curb-ramps-data-brief/main/hero.png" alt="Hero graphic for the Nashville curb ramps brief">
               <div class="card-body">
                 <p class="date">November 11, 2026</p>
@@ -521,7 +543,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-sidewalks-data-brief/main/hero.png" alt="Hero graphic for the Nashville sidewalks inventory brief">
               <div class="card-body">
                 <p class="date">November 10, 2026</p>
@@ -531,7 +553,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-historic-zoning-data-brief/main/hero.png" alt="Hero graphic for the Nashville historic zoning permits brief">
               <div class="card-body">
                 <p class="date">November 9, 2026</p>
@@ -541,7 +563,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-311-data-brief/main/hero.png" alt="Hero graphic for the Nashville 311 service requests brief">
               <div class="card-body">
                 <p class="date">November 8, 2026</p>
@@ -551,7 +573,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-trade-permits-data-brief/main/hero.png" alt="Hero graphic for the Nashville trade permits brief">
               <div class="card-body">
                 <p class="date">November 7, 2026</p>
@@ -561,7 +583,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-beer-permits-data-brief/main/hero.png" alt="Hero graphic for the Nashville beer permits brief">
               <div class="card-body">
                 <p class="date">November 6, 2026</p>
@@ -571,7 +593,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-police-incidents-data-brief/main/hero.png" alt="Hero graphic for the Nashville police incidents brief">
               <div class="card-body">
                 <p class="date">November 5, 2026</p>
@@ -581,7 +603,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-building-permit-applications-data-brief/main/hero.png" alt="Hero graphic for the Nashville building permit applications brief">
               <div class="card-body">
                 <p class="date">November 4, 2026</p>
@@ -591,7 +613,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-building-permits-data-brief/main/hero.png" alt="Hero graphic for the Nashville building permits issued brief">
               <div class="card-body">
                 <p class="date">November 3, 2026</p>
@@ -601,7 +623,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-traffic-accidents-data-brief/main/hero.png" alt="Hero graphic for the Nashville traffic accidents brief">
               <div class="card-body">
                 <p class="date">November 2, 2026</p>
@@ -611,7 +633,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-property-standards-data-brief/main/hero.png" alt="Hero graphic for the Nashville property standards brief">
               <div class="card-body">
                 <p class="date">November 1, 2026</p>
@@ -621,7 +643,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-street-occupancy-data-brief/main/hero.png" alt="Hero graphic for the Denver street occupancy permits brief">
               <div class="card-body">
                 <p class="date">October 30, 2026</p>
@@ -631,7 +653,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-energize-benchmarking-data-brief/main/hero.png" alt="Hero graphic for the Denver building energy benchmarking brief">
               <div class="card-body">
                 <p class="date">October 29, 2026</p>
@@ -641,7 +663,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-curb-ramps-data-brief/main/hero.png" alt="Hero graphic for the Denver curb ramps brief">
               <div class="card-body">
                 <p class="date">October 28, 2026</p>
@@ -651,7 +673,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-traffic-signals-data-brief/main/hero.png" alt="Hero graphic for the Denver traffic signals brief">
               <div class="card-body">
                 <p class="date">October 26, 2026</p>
@@ -661,7 +683,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-liquor-licenses-data-brief/main/hero.png" alt="Hero graphic for the Denver liquor licenses brief">
               <div class="card-body">
                 <p class="date">October 24, 2026</p>
@@ -671,7 +693,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-tree-inventory-data-brief/main/hero.png" alt="Hero graphic for the Denver tree inventory brief">
               <div class="card-body">
                 <p class="date">October 23, 2026</p>
@@ -681,7 +703,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-affordable-housing-data-brief/main/hero.png" alt="Hero graphic for the Denver affordable housing inventory brief">
               <div class="card-body">
                 <p class="date">October 21, 2026</p>
@@ -691,7 +713,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-rental-licenses-data-brief/main/hero.png" alt="Hero graphic for the Denver residential rental licenses brief">
               <div class="card-body">
                 <p class="date">October 20, 2026</p>
@@ -701,7 +723,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-str-licenses-data-brief/main/hero.png" alt="Hero graphic for the Denver short-term rental licenses brief">
               <div class="card-body">
                 <p class="date">October 19, 2026</p>
@@ -711,7 +733,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-crime-data-brief/main/hero.png" alt="Hero graphic for the Denver reported offenses brief">
               <div class="card-body">
                 <p class="date">October 17, 2026</p>
@@ -721,7 +743,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-property-sales-data-brief/main/charts/hero.png" alt="Hero graphic for the Denver property sales brief">
               <div class="card-body">
                 <p class="date">October 16, 2026</p>
@@ -731,7 +753,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-net-housing-change-data-brief/main/charts/hero.png" alt="Hero graphic for the Denver net housing change brief">
               <div class="card-body">
                 <p class="date">October 15, 2026</p>
@@ -741,7 +763,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-lead-service-lines-data-brief/main/charts/hero.png" alt="Hero graphic for the Denver lead service lines brief">
               <div class="card-body">
                 <p class="date">October 15, 2026</p>
@@ -751,7 +773,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/nashville-str-permits-data-brief/main/charts/hero.webp" alt="Hero graphic for the Nashville STR permits brief">
               <div class="card-body">
                 <p class="date">October 14, 2026</p>
@@ -761,7 +783,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/us-data-center-water-brief/main/charts/hero.png" alt="Hero graphic for the data center water brief">
               <div class="card-body">
                 <p class="date">October 12, 2026</p>
@@ -771,7 +793,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-311-data-brief/main/charts/hero-graphic.webp" alt="Hero graphic for the Denver 311 data brief">
               <div class="card-body">
                 <p class="date">October 12, 2026</p>
@@ -781,7 +803,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-housing-permits-data-brief/main/charts/hero.png" alt="Hero image for the Denver housing permits brief">
               <div class="card-body">
                 <p class="date">October 11, 2026</p>
@@ -791,7 +813,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-bike-safety-data-brief/main/charts/hero.png" alt="Hero image for the Denver bike safety brief">
               <div class="card-body">
                 <p class="date">October 10, 2026</p>
@@ -801,7 +823,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-tree-of-heaven-data-brief/main/charts/hero.png" alt="Hero image for the Denver tree of heaven brief">
               <div class="card-body">
                 <p class="date">October 8, 2026</p>
@@ -811,7 +833,7 @@
               </div>
             </article>
 
-      <article class="card">
+<article class="card">
               <img loading="lazy" decoding="async" src="https://raw.githubusercontent.com/adowlen/denver-homelessness-data-brief/main/charts/hero.png" alt="Hero image for the Denver homelessness brief">
               <div class="card-body">
                 <p class="date">October 8, 2026</p>
