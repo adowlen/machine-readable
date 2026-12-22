@@ -51,7 +51,7 @@ window.BRIEFS = {
   "topic": "Housing and property",
   "art": true,
   "brief": "brief-draft.md",
-  "charts": []
+  "charts": ["charts/scatter_permits_vs_rent_change.png", "charts/quartile_medians.png", "charts/ranked_zip_changes.png"]
  },
  "denver-rents-data-brief": {
   "figure": "15.2%",
