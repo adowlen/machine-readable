@@ -58,7 +58,7 @@ const card = b => `<a class="card" href="#${b.id}">${art(b)}<div><h3>${esc(b.tit
 /* ---------- Meta-analyses ---------- */
 const wire = n => `<svg class="wire" viewBox="0 0 56 100" preserveAspectRatio="none" aria-hidden="true">${
   Array.from({ length: n }, (_, i) => `<path d="M4 ${(i + .5) / n * 100}C34 ${(i + .5) / n * 100} 22 50 52 50"/>`).join('')}</svg>`;
-$('#metas').innerHTML = briefs.filter(b => b.meta).map((b, i) => `<div class="meta${i ? '' : ' first'}">
+$('#metas').innerHTML = briefs.filter(b => b.meta).map((b, i) => `<div class="meta${b.id === 'pittsburgh-blight-stack' ? ' first' : ''}">
   <div class="from">${b.from.map(s => `<a href="#${s.id}">${art(s)}<span>${esc(s.title)}</span></a>`).join('')}</div>
   ${wire(b.from.length)}
   <a class="result" href="#${b.id}">${art(b)}<div><h3>${esc(b.title)}</h3><p>${esc(b.summary)}</p></div></a></div>`).join('');

@@ -73,6 +73,9 @@ h2{font-size:clamp(2.6rem,5vw,4.2rem)}
 .result{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:1.8rem;align-items:center;text-decoration:none}
 .result h3{font-size:1.75rem}
 .result p{margin-top:.55rem;color:var(--soft);font-size:1rem;line-height:1.55}
+.meta.first .result{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.2rem}
+.meta.first h3{font-size:clamp(2.4rem,4vw,3.4rem)}
+.meta.first p{font-size:1.0625rem}
 
 /* Artwork, or a plate when a brief has none */
 .art{aspect-ratio:8/5;overflow:hidden;background:var(--night);position:relative}
