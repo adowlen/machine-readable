@@ -26,7 +26,7 @@ window.BRIEFS = {
  },
  "nashville-state-grants-data-brief": {
   "figure": "$65 million",
-  "label": "on one line, 17.65% of the whole state grant schedule",
+  "label": "on one line, 17.65% of Nashville's state grant schedule",
   "topic": "Public money",
   "art": true,
   "brief": "brief-draft.md",
@@ -39,7 +39,7 @@ window.BRIEFS = {
  },
  "denver-bought-at-the-peak-data-brief": {
   "figure": "2 in 3",
-  "label": "2021-22 buyers paid more than their home's typical value today",
+  "label": "2021-22 buyers paid more than their home's typical value today, on a ZIP-level index",
   "topic": "Housing and property",
   "art": true,
   "brief": "brief-draft.md",
@@ -87,7 +87,7 @@ window.BRIEFS = {
  },
  "us-government-data-spend-data-brief": {
   "figure": "$98.81 billion",
-  "label": "spent on financial administration in FY2024",
+  "label": "spent by state and local governments on financial administration in FY2024",
   "topic": "Public money",
   "art": true,
   "brief": "brief-draft.md",
@@ -245,7 +245,7 @@ window.BRIEFS = {
  },
  "davidson-election-results-data-brief": {
   "figure": "71.89%",
-  "label": "of 2024 presidential votes were cast early",
+  "label": "of 2024 presidential candidate votes were cast early",
   "topic": "Civic life",
   "art": true,
   "brief": "brief-draft.md",
@@ -297,7 +297,7 @@ window.BRIEFS = {
  },
  "denver-teardown-ledger-data-brief": {
   "figure": "42.2%",
-  "label": "of teardowns closed where no income-restricted unit is recorded",
+  "label": "of completed teardown cycles closed in neighborhoods recording no income-restricted units",
   "topic": "Housing and property",
   "art": true,
   "brief": "brief.md",
@@ -467,7 +467,7 @@ window.BRIEFS = {
  },
  "nashville-building-permits-data-brief": {
   "figure": "119 days",
-  "label": "median wait for a commercial tenant finish-out permit",
+  "label": "median wait for an issued commercial tenant finish-out permit",
   "topic": "Building and permits",
   "art": true,
   "brief": "brief-draft.md",
@@ -506,7 +506,7 @@ window.BRIEFS = {
  },
  "denver-street-occupancy-data-brief": {
   "figure": "34.6%",
-  "label": "of permitted street-days come from 1.8% of permits",
+  "label": "of permitted segment-days come from 1.8% of segment records",
   "topic": "Streets and transit",
   "art": true,
   "brief": "brief-draft.md",
@@ -519,7 +519,7 @@ window.BRIEFS = {
  },
  "denver-energize-benchmarking-data-brief": {
   "figure": "53.1",
-  "label": "median site EUI in 2025, down from 64.8 in 2016",
+  "label": "median site EUI in 2025 for the same buildings, down from 64.8 in 2016",
   "topic": "Environment and energy",
   "art": true,
   "brief": "brief-draft.md",
@@ -729,7 +729,7 @@ window.BRIEFS = {
  },
  "denver-bike-safety-data-brief": {
   "figure": "80%",
-  "label": "of bike crashes happened where there is no bike lane",
+  "label": "of bike crashes happened where there is no bike infrastructure",
   "topic": "Streets and transit",
   "art": true,
   "brief": "brief/denver-bike-safety-brief.md",
