@@ -1,6 +1,14 @@
 /* Extra details for each brief, keyed by repository name. Optional: a brief that is
    not listed here still appears, using the details in its card in index.html. */
 window.BRIEFS = {
+ "nashville-permit-pipeline-data-brief": {
+  "figure": "13.9%",
+  "label": "of applications filed in 2024 spent over a year in the system; issued permits alone say 1.3%",
+  "topic": "Building and permits",
+  "art": true,
+  "brief": "brief-draft.md",
+  "charts": ["charts/chart_pipeline_cohorts.png", "charts/chart_km_curves.png", "charts/chart_type_pipeline.png"]
+ },
  "pittsburgh-blight-stack-data-brief": {
   "figure": "1,261",
   "label": "parcels on all three Pittsburgh lists at once",
