@@ -3,7 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Machine Readable - Civic data, read together</title>
+  <meta name="claude:search" content="Machine Readable is a catalog of free civic data briefs about Denver, Nashville, Pittsburgh and the US. Visitors switch on three Pittsburgh parcel lists to see where they overlap, browse meta-analyses, search and filter every brief, and read each one with its charts. Dark teal night-city header, amber lights, green-bar computer paper catalog.">
   <meta name="description" content="Machine Readable publishes free, open, reproducible civic data briefs for advocates, journalists, and residents.">
+  <meta name="theme-color" content="#0b2529">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Machine Readable">
   <meta property="og:title" content="Machine Readable - Civic data, read together">
@@ -14,299 +17,99 @@
   <meta name="twitter:title" content="Machine Readable - Civic data, read together">
   <meta name="twitter:description" content="Machine Readable publishes free, open, reproducible civic data briefs for advocates, journalists, and residents.">
   <meta name="twitter:image" content="https://raw.githubusercontent.com/adowlen/machine-readable/main/machine-readable-social-preview.jpg">
-  <title>Machine Readable - Civic data, read together</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #101417;
-      --panel: #171d21;
-      --panel-2: #1d2429;
-      --text: #f2f0e9;
-      --muted: #b8c0c4;
-      --amber: #f5a800;
-      --amber-soft: #ffd166;
-      --teal: #19b8a6;
-      --teal-soft: #83e6da;
-      --line: #30383e;
-      --shadow: rgba(0, 0, 0, 0.28);
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background:
-        radial-gradient(circle at 12% 0%, rgba(245, 168, 0, 0.13), transparent 30rem),
-        radial-gradient(circle at 88% 8%, rgba(25, 184, 166, 0.12), transparent 28rem),
-        var(--bg);
-      color: var(--text);
-      font-family: Inter, ui-sans-system, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.55;
-    }
-
-    a { color: var(--teal-soft); }
-
-    .wrap {
-      width: min(1120px, calc(100% - 2rem));
-      margin: 0 auto;
-    }
-
-    header {
-      padding: 4.5rem 0 2.5rem;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.55rem;
-      margin: 0 0 1rem;
-      color: var(--amber-soft);
-      font-size: 0.82rem;
-      font-weight: 800;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-
-    .eyebrow::before {
-      width: 0.72rem;
-      height: 0.72rem;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--amber), var(--teal));
-      content: "";
-    }
-
-    h1 {
-      max-width: 780px;
-      margin: 0;
-      font-size: clamp(2.7rem, 8vw, 5.8rem);
-      line-height: 0.95;
-      letter-spacing: -0.055em;
-    }
-
-    h1 span { color: var(--amber); }
-
-    .mission {
-      max-width: 760px;
-      margin: 1.35rem 0 0;
-      color: var(--muted);
-      font-size: clamp(1.08rem, 2vw, 1.3rem);
-    }
-
-    .principles {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-top: 1.6rem;
-    }
-
-    .principles span {
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.035);
-      padding: 0.38rem 0.75rem;
-      color: var(--text);
-      font-size: 0.9rem;
-      font-weight: 650;
-    }
-
-    main { padding: 2.4rem 0 3.5rem; }
-
-
-    .tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 1.1rem;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .tab {
-      appearance: none;
-      border: 0;
-      border-bottom: 3px solid transparent;
-      background: transparent;
-      color: var(--muted);
-      font: inherit;
-      font-size: 1.05rem;
-      font-weight: 750;
-      padding: 0.6rem 0.9rem;
-      margin-bottom: -1px;
-      cursor: pointer;
-    }
-
-    .tab[aria-selected="true"] {
-      color: var(--text);
-      border-bottom-color: var(--amber);
-    }
-
-    .tab-count {
-      display: inline-block;
-      min-width: 1.7em;
-      margin-left: 0.35rem;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      padding: 0.05rem 0.45rem;
-      color: var(--muted);
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-align: center;
-    }
-
-    .tab[aria-selected="true"] .tab-count { color: var(--amber-soft); }
-
-    .panel-note {
-      margin: 0 0 1.2rem;
-      color: var(--muted);
-    }
-
-    .tabpanel[hidden] { display: none; }
-
-    .section-head {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 1.2rem;
-    }
-
-    h2 {
-      margin: 0;
-      font-size: clamp(1.65rem, 4vw, 2.4rem);
-      letter-spacing: -0.03em;
-    }
-
-    .section-head p {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1rem;
-    }
-
-    .card {
-      display: flex;
-      min-height: 100%;
-      flex-direction: column;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      background: linear-gradient(145deg, var(--panel), var(--panel-2));
-      box-shadow: 0 18px 42px var(--shadow);
-    }
-
-    .card.featured { grid-column: span 2; }
-
-    .card img {
-      display: block;
-      width: 100%;
-      aspect-ratio: 16 / 6.5;
-      object-fit: cover;
-      border-bottom: 1px solid var(--line);
-      background: #0b0e10;
-    }
-
-    .card-body {
-      display: flex;
-      flex: 1;
-      flex-direction: column;
-      padding: 1.35rem;
-    }
-
-    .date {
-      margin: 0 0 0.5rem;
-      color: var(--amber-soft);
-      font-size: 0.8rem;
-      font-weight: 800;
-      letter-spacing: 0.11em;
-      text-transform: uppercase;
-    }
-
-    h3 {
-      margin: 0 0 0.7rem;
-      font-size: 1.55rem;
-      line-height: 1.12;
-      letter-spacing: -0.025em;
-    }
-
-    .summary {
-      margin: 0;
-      color: var(--muted);
-    }
-
-
-    .builds-on {
-      margin: 0.85rem 0 0;
-      color: var(--teal-soft);
-      font-size: 0.92rem;
-      font-weight: 650;
-    }
-
-    .repo-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      width: fit-content;
-      margin-top: auto;
-      padding-top: 1.25rem;
-      font-weight: 800;
-      text-decoration: none;
-    }
-
-    .repo-link:hover { text-decoration: underline; }
-    .repo-link::after { content: "->"; color: var(--amber); }
-
-    .note {
-      margin-top: 1rem;
-      border-left: 4px solid var(--teal);
-      background: rgba(25, 184, 166, 0.08);
-      padding: 1rem 1.15rem;
-      color: var(--muted);
-    }
-
-    .note strong { color: var(--text); }
-
-    footer {
-      border-top: 1px solid var(--line);
-      padding: 1.4rem 0 2rem;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    @media (max-width: 720px) {
-      header { padding-top: 3rem; }
-      .grid { grid-template-columns: 1fr; }
-      .card.featured { grid-column: span 1; }
-      .card img { aspect-ratio: 16 / 9; }
-      .section-head { display: block; }
-      .section-head p { margin-top: 0.35rem; }
-    }
-  </style>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b2529'/%3E%3Cpath d='M5 6h9v5H5zM5 21h9v5H5zM18 21h9v5h-9z' fill='%232f7f7a'/%3E%3Cpath d='M18 6h9v5h-9zM5 13.500h9v5H5zM18 13.500h9v5h-9z' fill='%23f5a800'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/big-shoulders-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <noscript><style>#source{display:block!important}.js{display:none!important}</style></noscript>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <p class="eyebrow">Machine Readable</p>
-      <h1>Civic data, <span>read together.</span></h1>
-      <p class="mission">Machine Readable fuses government datasets that were never meant to be read together and publishes the analysis free for advocates, journalists, and anyone trying to understand their city.</p>
-      <div class="principles" aria-label="Project principles">
-        <span>Free</span>
-        <span>Open</span>
-        <span>Reproducible</span>
-        <span>Full write-up, charts, code, and data</span>
+<a class="skip" href="#individual-analyses">Skip to the briefs</a>
+
+<div id="home">
+  <header class="night">
+    <nav class="wrap bar" aria-label="Main">
+      <a class="mark" href="#top">Machine Readable</a>
+      <div class="links">
+        <a href="#meta-analyses">Meta-analyses</a>
+        <a href="#individual-analyses">All briefs</a>
+        <a class="opt" href="#your-city">Your city</a>
+        <a href="https://github.com/adowlen/machine-readable">GitHub</a>
+        <a href="https://www.linkedin.com/company/machine-readable-project/">LinkedIn</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Civic data, <br>read together.</h1>
+        <p class="intro">Machine Readable fuses government datasets that were never meant to be read together and publishes the analysis free for advocates, journalists, and anyone trying to understand their city.</p>
+
+        <div class="join js">
+          <p class="join-ask" id="join-ask">Three Pittsburgh lists name troubled parcels. Turn on more than one to see which parcels they share.</p>
+          <div class="lists" role="group" aria-labelledby="join-ask">
+            <button type="button" data-list="d" aria-pressed="true"><i></i><span>Behind on property tax</span><b>26,134</b></button>
+            <button type="button" data-list="c" aria-pressed="false"><i></i><span>Condemned or dead-end</span><b>2,917</b></button>
+            <button type="button" data-list="u" aria-pressed="false"><i></i><span>Unresolved enforcement case</span><b>9,138</b></button>
+          </div>
+          <p class="readout" aria-live="polite"><strong id="join-n">26,134</strong> <span id="join-t">parcels are behind on property tax.</span></p>
+          <a class="join-link" href="#pittsburgh-blight-stack">Read The Blight Stack</a>
+        </div>
+      </div>
+      <div class="city js">
+        <canvas id="city" role="img" aria-label="An illustrated night view of a city at the meeting of three rivers. Each light stands for a group of Pittsburgh parcels on the lists you turned on."></canvas>
+        <p id="city-note">Each light is 10 of the city's 142,396 parcels. The layout is an illustration, not a map.</p>
       </div>
     </div>
   </header>
 
-  <main class="wrap">
-    <div class="tabs" role="tablist" aria-label="Brief collections">
-      <button class="tab" role="tab" id="tab-meta" aria-controls="panel-meta" aria-selected="true" data-hash="#meta-analyses">Meta-analyses <span class="tab-count"></span></button>
-      <button class="tab" role="tab" id="tab-individual" aria-controls="panel-individual" aria-selected="false" data-hash="#individual-analyses">Individual Analyses <span class="tab-count"></span></button>
-    </div>
+  <main class="js">
+    <section id="meta-analyses" class="wrap metas">
+      <h2>Meta-analyses</h2>
+      <p class="sub">These briefs start from earlier ones and read them together. Each one shows the briefs it builds on.</p>
+      <div id="metas"></div>
+    </section>
 
+    <section id="individual-analyses" class="paper">
+      <div class="wrap">
+        <h2 id="all-title">All briefs</h2>
+        <p class="sub">Every brief comes with its full write-up, charts, code and data.</p>
+        <div class="tools">
+          <label class="search"><span>Search the briefs</span><input id="q" type="search" placeholder="Try rent, crosswalks or trees" autocomplete="off"></label>
+          <label class="topic"><span>Topic</span><select id="topic"></select></label>
+          <div class="seg" id="views" role="group" aria-label="View">
+            <button type="button" data-view="pictures" aria-pressed="true">Pictures</button>
+            <button type="button" data-view="list" aria-pressed="false">List</button>
+          </div>
+        </div>
+        <div class="places" id="places" role="group" aria-label="Place"></div>
+        <p class="found" id="found" aria-live="polite"></p>
+        <div id="catalog"></div>
+      </div>
+    </section>
+  </main>
+
+  <section id="your-city" class="amber">
+    <div class="wrap">
+      <h2>Bring this to your city</h2>
+      <div>
+        <p>The data is already public where you live too. Fork a brief repository, point the same playbook at your city's open data portal, and publish what you find.</p>
+        <p>Every brief includes its methodology and code. If you publish something, open a pull request and we'll link it.</p>
+        <p class="acts"><a class="btn" href="https://github.com/adowlen?tab=repositories">Browse the repositories</a> <a class="btn line" href="https://www.linkedin.com/company/machine-readable-project/">Follow new briefs on LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="night foot"><div class="wrap">
+    <a class="mark" href="#top">Machine Readable</a>
+    <p>Free, open, reproducible civic data. Reuse with attribution.</p>
+  </div></footer>
+</div>
+
+<article id="reader" hidden></article>
+<dialog id="zoom" aria-label="Chart"><button type="button" aria-label="Close chart">Close</button><img alt=""></dialog>
+
+<!-- THE CATALOG. This is the list the site is built from. To publish a brief, add its card
+     at the top of the right panel, exactly as before. Everything above updates by itself. -->
+<div id="source" hidden>
     <div class="tabpanel" role="tabpanel" id="panel-meta" aria-labelledby="tab-meta">
       <p class="panel-note">Briefs that combine two or more earlier Machine Readable analyses and read them together. Each card names the briefs it builds on.</p>
       <section class="grid" aria-label="Meta-analyses: syntheses of earlier Machine Readable briefs">
@@ -947,35 +750,10 @@
     </section>
     </div>
 
-    <aside class="note">
-      <strong>Bring this to your city.</strong> The data is already public where you live too. Fork a brief repository, point the same playbook at your city's open data portal, and publish what you find.
-    </aside>
-  </main>
+</div>
 
-  <footer>
-    <div class="wrap">Machine Readable - free, open, reproducible civic data. Reuse with attribution.</div>
-  </footer>
-  <script>
-    (function () {
-      var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
-      tabs.forEach(function (t) {
-        var panel = document.getElementById(t.getAttribute('aria-controls'));
-        var count = t.querySelector('.tab-count');
-        if (panel && count) count.textContent = panel.querySelectorAll('.card').length;
-        t.addEventListener('click', function () { activate(t, true); });
-      });
-      function activate(tab, updateHash) {
-        tabs.forEach(function (t) {
-          var on = t === tab;
-          t.setAttribute('aria-selected', on ? 'true' : 'false');
-          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
-        });
-        if (updateHash) history.replaceState(null, '', tab.getAttribute('data-hash'));
-      }
-      var start = tabs[0];
-      tabs.forEach(function (t) { if (t.getAttribute('data-hash') === location.hash) start = t; });
-      activate(start, false);
-    })();
-  </script>
+<script src="briefs.js"></script>
+<script src="marked.min.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
