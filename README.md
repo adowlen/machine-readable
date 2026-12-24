@@ -12,6 +12,8 @@ Every brief is open and reproducible: full write-up, charts, code, and data. No 
 
 | Date | Brief | The one-line version |
 |------|-------|----------------------|
+| 2026-12-24 | [Denver Traffic Calming Facilities](https://github.com/adowlen/denver-traffic-calming-data-brief) | All 382 facility points in Denver's traffic calming layer, 265 built and 117 planned, record the neighborhood bikeway flag as Yes. |
+| 2026-12-24 | [Denver Traffic Calming Facilities](https://github.com/adowlen/denver-traffic-calming-data-brief) | All 382 facility points in Denver's traffic calming layer, 265 built and 117 planned, record the neighborhood bikeway flag as Yes. |
 | 2026-12-23 | [Nashville General Government Employees Demographics](https://github.com/adowlen/nashville-general-government-demographics-data-brief) | Of the 11,622 people on Metro Nashville's general-government demographics roster, 5,671 (48.8 percent, derived) record a county of residence outside Davidson County. |
 | 2026-12-22 | [Nashville's Permit Pipeline: The Issued and the Still-Waiting](https://github.com/adowlen/nashville-permit-pipeline-data-brief) | Reading Nashville's issued permits and its still-unissued applications together: 13.9 percent of the applications filed in 2024 spent more than a year in the system, against 1.3 percent among the issued permits alone. |
 | 2026-12-21 | [Pittsburgh Property Tax Delinquency](https://github.com/adowlen/pittsburgh-tax-delinquency-data-brief) | 26,134 Pittsburgh parcels owe $100.76 million in delinquent property tax; the top 10 percent of parcels owe half of it, and 47.9 percent have been delinquent for at least three years. |
