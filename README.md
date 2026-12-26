@@ -12,6 +12,7 @@ Every brief is open and reproducible: full write-up, charts, code, and data. No 
 
 | Date | Brief | The one-line version |
 |------|-------|----------------------|
+| 2026-12-26 | [Nashville Metro Credit Card Transactions](https://github.com/adowlen/nashville-credit-card-transactions-data-brief) | Across 99,450 Nashville Metro credit card transactions (FY2016-2026), the net total is $30,870,268.15, about 0.24 percent of the invoiced vendor payments total published 2026-12-09, and the median positive charge is $163.76. |
 | 2026-12-25 | [Denver DOTI 311 Service Requests](https://github.com/adowlen/denver-doti-311-data-brief) | In Denver's DOTI 311 ledger of 29,956 cases, Transportation Design cases took a median of 42.0 days to close against 2.0 days for Street Maintenance (both derived). |
 | 2026-12-24 | [Denver Traffic Calming Facilities](https://github.com/adowlen/denver-traffic-calming-data-brief) | All 382 facility points in Denver's traffic calming layer, 265 built and 117 planned, record the neighborhood bikeway flag as Yes. |
 | 2026-12-23 | [Nashville General Government Employees Demographics](https://github.com/adowlen/nashville-general-government-demographics-data-brief) | Of the 11,622 people on Metro Nashville's general-government demographics roster, 5,671 (48.8 percent, derived) record a county of residence outside Davidson County. |
